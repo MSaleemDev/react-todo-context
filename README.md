@@ -2,7 +2,7 @@
 
 A modern, highly responsive task management application built to demonstrate clean state architecture in React. The project bypasses traditional prop-drilling by leveraging a centralized data broadcasting layer via the React Context API, backed by seamless client-side data persistence.
 
-🚀 **Live Demo:** [View Live App](soon)  
+🚀 **Live Demo:** [View Live App](https://todo-react-context.vercel.app/)  
 📂 **Context Architecture Branch:** `main` (Redux Toolkit implementation coming soon in an isolated repository)
 
 ---
